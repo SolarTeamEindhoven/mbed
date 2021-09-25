@@ -383,6 +383,7 @@ int can_read(can_t *obj, CAN_Message *msg, int handle) {
 void can_reset(can_t *obj) {
     can_disable(obj);
     obj->dev->GSR = 0; // Reset error counter when CAN1MOD is in reset
+    can_enable(obj);
 }
 
 unsigned char can_rderror(can_t *obj) {
