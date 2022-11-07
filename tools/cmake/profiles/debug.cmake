@@ -8,7 +8,8 @@ function(mbed_set_profile_options target mbed_toolchain)
     if(${mbed_toolchain} STREQUAL "GCC_ARM")
         list(APPEND profile_c_compile_options
             "-c"
-            "-Og"
+            "-O0"
+            "-g3"
         )
         target_compile_options(${target}
             INTERFACE
@@ -19,7 +20,8 @@ function(mbed_set_profile_options target mbed_toolchain)
             "-c"
             "-fno-rtti"
             "-Wvla"
-            "-Og"
+            "-O0"
+            "-g3"
         )
         target_compile_options(${target}
             INTERFACE
