@@ -50,7 +50,7 @@ target_link_libraries(mbed-os
         mbed-core
 )
 
-add_library(mbed-baremetal INTERFACE ../eslib/can/can_acceptance_filter_stm32g474xx.cpp ../eslib/can/can_acceptance_filter_stm32g474xx.h ../eslib/can/can_acceptance_filter.h ../eslib/can/can_acceptance_filter_common.h)
+add_library(mbed-baremetal INTERFACE)
 
 target_link_libraries(mbed-baremetal
     INTERFACE
