@@ -24,7 +24,7 @@
 #include "PeripheralPins.h"
 #include "mbed_error.h"
 
-static uintptr_t can_irq_contexts[2] = {0};
+static uintptr_t can_irq_contexts[3] = {0};
 static can_irq_handler irq_handler;
 
 /** Call all the init functions
