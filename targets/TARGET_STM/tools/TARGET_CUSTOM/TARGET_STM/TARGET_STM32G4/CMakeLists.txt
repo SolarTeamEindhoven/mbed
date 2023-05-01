@@ -1,0 +1,1 @@
+add_subdirectory(TARGET_STM32G474xE EXCLUDE_FROM_ALL)
