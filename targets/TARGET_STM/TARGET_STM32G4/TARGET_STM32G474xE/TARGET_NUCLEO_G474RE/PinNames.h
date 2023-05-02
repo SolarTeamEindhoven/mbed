@@ -136,28 +136,6 @@ typedef enum {
     PC_14      = 0x2E,
     PC_15      = 0x2F,
     PD_2       = 0x32,
-    // <Beun>
-    // Pins below are only valid for STM32G474 packages that have port E (i.e. the VE).
-    // But I couldn't be bothered to do it neatly so it's added to the RE pin definitions.
-    // Note that the RE DOES NOT have these pins
-    // These values come with slopen=kopen garantie
-    PE_0       = 0x40,
-    PE_1       = 0x41,
-    PE_2       = 0x42,
-    PE_3       = 0x43,
-    PE_4       = 0x44,
-    PE_5       = 0x45,
-    PE_6       = 0x46,
-    PE_7       = 0x47,
-    PE_8       = 0x48,
-    PE_9       = 0x49,
-    PE_10      = 0x4A,
-    PE_11      = 0x4B,
-    PE_12      = 0x4C,
-    PE_13      = 0x4D,
-    PE_14      = 0x4E,
-    PE_15      = 0x4F,
-    // </Beun>
     PF_0       = 0x50,
     PF_1       = 0x51,
     PG_10      = 0x6A,
