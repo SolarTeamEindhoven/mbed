@@ -1,6 +1,6 @@
 /**
   ******************************************************************************
-  * @file    stm32g474xx.h
+  * @file    stm32g474ret.h
   * @author  MCD Application Team
   * @brief   CMSIS STM32G474xx Device Peripheral Access Layer Header File.
   *
@@ -27,7 +27,7 @@
   * @{
   */
 
-/** @addtogroup stm32g474xx
+/** @addtogroup stm32g474ret
   * @{
   */
 
