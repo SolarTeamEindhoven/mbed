@@ -3082,7 +3082,16 @@
             "STM32G474xx"
         ]
     },
-    "NUCLEO_G474RE": {
+
+    "STM32G474QET": {
+        "inherits": ["MCU_STM32G474xE"],
+        "device_name": "STM32G474QET"
+    },
+
+
+
+
+"NUCLEO_G474RE": {
         "inherits": [
             "MCU_STM32G474xE"
         ],

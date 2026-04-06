@@ -2,7 +2,7 @@
  * SPDX-License-Identifier: BSD-3-Clause
  ******************************************************************************
  *
- * Copyright (c) 2016-2021 STMicroelectronics.
+ * Copyright (c) 2016-2026 STMicroelectronics.
  * All rights reserved.
  *
  * This software component is licensed by ST under BSD 3-Clause license,
@@ -12,10 +12,10 @@
  *
  ******************************************************************************
  *
- * Automatically generated from STM32CubeMX/db/mcu/STM32G474R(B-C-E)Tx.xml
+ * Automatically generated from STM32CubeMX/db/mcu/STM32G474Q(B-C-E)Tx.xml
  */
 
-/* MBED TARGET LIST: NUCLEO_G474RE */
+/* MBED TARGET LIST: xxx */
 
 #ifndef MBED_PINNAMES_H
 #define MBED_PINNAMES_H
@@ -135,9 +135,90 @@ typedef enum {
     PC_13_ALT0 = PC_13 | ALT0, // same pin used for alternate HW
     PC_14      = 0x2E,
     PC_15      = 0x2F,
+    PD_0       = 0x30,
+    PD_1       = 0x31,
     PD_2       = 0x32,
+    PD_3       = 0x33,
+    PD_4       = 0x34,
+    PD_5       = 0x35,
+    PD_6       = 0x36,
+    PD_7       = 0x37,
+    PD_8       = 0x38,
+    PD_8_ALT0  = PD_8  | ALT0, // same pin used for alternate HW
+    PD_9       = 0x39,
+    PD_9_ALT0  = PD_9  | ALT0, // same pin used for alternate HW
+    PD_10      = 0x3A,
+    PD_10_ALT0 = PD_10 | ALT0, // same pin used for alternate HW
+    PD_10_ALT1 = PD_10 | ALT1, // same pin used for alternate HW
+    PD_11      = 0x3B,
+    PD_11_ALT0 = PD_11 | ALT0, // same pin used for alternate HW
+    PD_11_ALT1 = PD_11 | ALT1, // same pin used for alternate HW
+    PD_12      = 0x3C,
+    PD_12_ALT0 = PD_12 | ALT0, // same pin used for alternate HW
+    PD_12_ALT1 = PD_12 | ALT1, // same pin used for alternate HW
+    PD_13      = 0x3D,
+    PD_13_ALT0 = PD_13 | ALT0, // same pin used for alternate HW
+    PD_13_ALT1 = PD_13 | ALT1, // same pin used for alternate HW
+    PD_14      = 0x3E,
+    PD_14_ALT0 = PD_14 | ALT0, // same pin used for alternate HW
+    PD_14_ALT1 = PD_14 | ALT1, // same pin used for alternate HW
+    PD_15      = 0x3F,
+    PE_0       = 0x40,
+    PE_0_ALT0  = PE_0  | ALT0, // same pin used for alternate HW
+    PE_1       = 0x41,
+    PE_1_ALT0  = PE_1  | ALT0, // same pin used for alternate HW
+    PE_2       = 0x42,
+    PE_2_ALT0  = PE_2  | ALT0, // same pin used for alternate HW
+    PE_3       = 0x43,
+    PE_3_ALT0  = PE_3  | ALT0, // same pin used for alternate HW
+    PE_4       = 0x44,
+    PE_4_ALT0  = PE_4  | ALT0, // same pin used for alternate HW
+    PE_5       = 0x45,
+    PE_5_ALT0  = PE_5  | ALT0, // same pin used for alternate HW
+    PE_6       = 0x46,
+    PE_7       = 0x47,
+    PE_8       = 0x48,
+    PE_8_ALT0  = PE_8  | ALT0, // same pin used for alternate HW
+    PE_8_ALT1  = PE_8  | ALT1, // same pin used for alternate HW
+    PE_9       = 0x49,
+    PE_10      = 0x4A,
+    PE_10_ALT0 = PE_10 | ALT0, // same pin used for alternate HW
+    PE_10_ALT1 = PE_10 | ALT1, // same pin used for alternate HW
+    PE_11      = 0x4B,
+    PE_11_ALT0 = PE_11 | ALT0, // same pin used for alternate HW
+    PE_11_ALT1 = PE_11 | ALT1, // same pin used for alternate HW
+    PE_12      = 0x4C,
+    PE_12_ALT0 = PE_12 | ALT0, // same pin used for alternate HW
+    PE_12_ALT1 = PE_12 | ALT1, // same pin used for alternate HW
+    PE_13      = 0x4D,
+    PE_14      = 0x4E,
+    PE_15      = 0x4F,
     PF_0       = 0x50,
     PF_1       = 0x51,
+    PF_2       = 0x52,
+    PF_3       = 0x53,
+    PF_4       = 0x54,
+    PF_5       = 0x55,
+    PF_6       = 0x56,
+    PF_7       = 0x57,
+    PF_8       = 0x58,
+    PF_9       = 0x59,
+    PF_10      = 0x5A,
+    PF_11      = 0x5B,
+    PF_12      = 0x5C,
+    PF_13      = 0x5D,
+    PF_14      = 0x5E,
+    PF_15      = 0x5F,
+    PG_0       = 0x60,
+    PG_1       = 0x61,
+    PG_2       = 0x62,
+    PG_3       = 0x63,
+    PG_4       = 0x64,
+    PG_5       = 0x65,
+    PG_6       = 0x66,
+    PG_7       = 0x67,
+    PG_8       = 0x68,
+    PG_9       = 0x69,
     PG_10      = 0x6A,
 
     /**** ADC internal channels ****/
@@ -148,41 +229,41 @@ typedef enum {
 
 #ifdef TARGET_FF_ARDUINO_UNO
     // Arduino Uno (Rev3) pins
-    ARDUINO_UNO_A0  = PA_0,
-    ARDUINO_UNO_A1  = PA_1,
-    ARDUINO_UNO_A2  = PA_4,
-    ARDUINO_UNO_A3  = PB_0,
-    ARDUINO_UNO_A4  = PC_1,
-    ARDUINO_UNO_A5  = PC_0,
+    ARDUINO_UNO_A0  = 0,
+    ARDUINO_UNO_A1  = 0,
+    ARDUINO_UNO_A2  = 0,
+    ARDUINO_UNO_A3  = 0,
+    ARDUINO_UNO_A4  = 0,
+    ARDUINO_UNO_A5  = 0,
 
-    ARDUINO_UNO_D0  = PC_5,
-    ARDUINO_UNO_D1  = PC_4,
-    ARDUINO_UNO_D2  = PA_10,
-    ARDUINO_UNO_D3  = PB_3,
-    ARDUINO_UNO_D4  = PB_5,
-    ARDUINO_UNO_D5  = PB_4,
-    ARDUINO_UNO_D6  = PB_10,
-    ARDUINO_UNO_D7  = PA_8,
-    ARDUINO_UNO_D8  = PA_9,
-    ARDUINO_UNO_D9  = PC_7,
-    ARDUINO_UNO_D10 = PB_6,
-    ARDUINO_UNO_D11 = PA_7,
-    ARDUINO_UNO_D12 = PA_6,
-    ARDUINO_UNO_D13 = PA_5,
-    ARDUINO_UNO_D14 = PB_9,
-    ARDUINO_UNO_D15 = PB_8,
+    ARDUINO_UNO_D0  = 0,
+    ARDUINO_UNO_D1  = 0,
+    ARDUINO_UNO_D2  = 0,
+    ARDUINO_UNO_D3  = 0,
+    ARDUINO_UNO_D4  = 0,
+    ARDUINO_UNO_D5  = 0,
+    ARDUINO_UNO_D6  = 0,
+    ARDUINO_UNO_D7  = 0,
+    ARDUINO_UNO_D8  = 0,
+    ARDUINO_UNO_D9  = 0,
+    ARDUINO_UNO_D10 = 0,
+    ARDUINO_UNO_D11 = 0,
+    ARDUINO_UNO_D12 = 0,
+    ARDUINO_UNO_D13 = 0,
+    ARDUINO_UNO_D14 = 0,
+    ARDUINO_UNO_D15 = 0,
 #endif
 
     // STDIO for console print
 #ifdef MBED_CONF_TARGET_STDIO_UART_TX
     CONSOLE_TX = MBED_CONF_TARGET_STDIO_UART_TX,
 #else
-    CONSOLE_TX = PA_2,
+    CONSOLE_TX = 0,
 #endif
 #ifdef MBED_CONF_TARGET_STDIO_UART_RX
     CONSOLE_RX = MBED_CONF_TARGET_STDIO_UART_RX,
 #else
-    CONSOLE_RX = PA_3,
+    CONSOLE_RX = 0,
 #endif
 
     /**** USB pins ****/
@@ -202,8 +283,14 @@ typedef enum {
     SYS_JTMS_SWDIO = PA_13,
     SYS_JTRST = PB_4,
     SYS_PVD_IN = PB_7,
+    SYS_TRACECLK = PE_2,
+    SYS_TRACED0 = PE_3,
+    SYS_TRACED1 = PE_4,
+    SYS_TRACED2 = PE_5,
+    SYS_TRACED3 = PE_6,
     SYS_WKUP1 = PA_0,
     SYS_WKUP2 = PC_13,
+    SYS_WKUP3 = PE_6,
     SYS_WKUP4 = PA_2,
     SYS_WKUP5 = PC_5,
 
@@ -212,8 +299,8 @@ typedef enum {
 } PinName;
 
 // Standardized LED and button names
-#define LED1     PA_5   // LD2 [green led]
-#define BUTTON1  PC_13  // B1 [blue push button]
+// #define LED1     Px_x   // TODO
+// #define BUTTON1  Px_x   // TODO
 
 #ifdef __cplusplus
 }

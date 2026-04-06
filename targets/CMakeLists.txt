@@ -3,7 +3,7 @@
 
 if(${CMAKE_CROSSCOMPILING})
     include(mbed_set_linker_script)
-    
+
     add_subdirectory(TARGET_Ambiq_Micro EXCLUDE_FROM_ALL)
     add_subdirectory(TARGET_Analog_Devices EXCLUDE_FROM_ALL)
     add_subdirectory(TARGET_ARM_FM EXCLUDE_FROM_ALL)

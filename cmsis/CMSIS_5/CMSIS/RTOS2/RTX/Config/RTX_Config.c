@@ -26,7 +26,7 @@
  */
  
 #include "cmsis_compiler.h"
-#include "rtx_os.h"
+#include <rtx_os.h>
  
 // OS Idle Thread
 __WEAK __NO_RETURN void osRtxIdleThread (void *argument) {

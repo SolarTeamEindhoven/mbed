@@ -25,7 +25,7 @@ project(mbed-os)
 
 # Add all paths to the list files within Mbed OS
 list(APPEND CMAKE_MODULE_PATH
-    "${mbed-os_SOURCE_DIR}/platform/FEATURE_EXPERIMENTAL_API/FEATURE_PSA/TARGET_TFM/TARGET_TFM_LATEST/scripts;${mbed-os_SOURCE_DIR}/targets/TARGET_Cypress/scripts;${mbed-os_SOURCE_DIR}/targets/TARGET_NXP/scripts;${mbed-os_SOURCE_DIR}/targets/TARGET_NUVOTON/scripts/"
+        "${mbed-os_SOURCE_DIR}/platform/FEATURE_EXPERIMENTAL_API/FEATURE_PSA/TARGET_TFM/TARGET_TFM_LATEST/scripts;${mbed-os_SOURCE_DIR}/targets/TARGET_Cypress/scripts;${mbed-os_SOURCE_DIR}/targets/TARGET_NXP/scripts;${mbed-os_SOURCE_DIR}/targets/TARGET_NUVOTON/scripts/"
 )
 
 add_subdirectory(extern)
@@ -45,7 +45,7 @@ add_library(mbed-core INTERFACE)
 add_library(mbed-os INTERFACE)
 
 target_link_libraries(mbed-os
-    INTERFACE
+        INTERFACE
         mbed-rtos
         mbed-core
 )
@@ -53,7 +53,7 @@ target_link_libraries(mbed-os
 add_library(mbed-baremetal INTERFACE)
 
 target_link_libraries(mbed-baremetal
-    INTERFACE
+        INTERFACE
         mbed-core
 )
 # Validate selected C library type
@@ -63,17 +63,17 @@ if(${CMAKE_CROSSCOMPILING})
         if(NOT "small" IN_LIST MBED_TARGET_SUPPORTED_C_LIBS)
             if("std" IN_LIST MBED_TARGET_SUPPORTED_C_LIBS)
                 message(WARNING
-                    "We noticed that target.c_lib is set to `${MBED_C_LIB}`."
-                    " As the ${MBED_TARGET} target does not support a small C library for the ${MBED_TOOLCHAIN} toolchain,"
-                    " we are using the standard C library instead."
+                        "We noticed that target.c_lib is set to `${MBED_C_LIB}`."
+                        " As the ${MBED_TARGET} target does not support a small C library for the ${MBED_TOOLCHAIN} toolchain,"
+                        " we are using the standard C library instead."
                 )
                 set(MBED_C_LIB "std" CACHE STRING "")
             endif()
         endif()
     elseif(NOT ${MBED_C_LIB} IN_LIST MBED_TARGET_SUPPORTED_C_LIBS)
         message(FATAL_ERROR
-            "Invalid `target.c_lib` ('${MBED_C_LIB}') for '${MBED_TARGET}' target."
-            "\nPossible value(s): ${MBED_TARGET_SUPPORTED_C_LIBS}"
+                "Invalid `target.c_lib` ('${MBED_C_LIB}') for '${MBED_TARGET}' target."
+                "\nPossible value(s): ${MBED_TARGET_SUPPORTED_C_LIBS}"
         )
     endif()
 
@@ -81,7 +81,7 @@ if(${CMAKE_CROSSCOMPILING})
     set(MBED_PRINTF_LIB_TYPES std minimal-printf)
     if(NOT ${MBED_PRINTF_LIB} IN_LIST MBED_PRINTF_LIB_TYPES)
         message(FATAL_ERROR
-            "Invalid printf library type '${MBED_PRINTF_LIB}'. Possible values:\n ${MBED_PRINTF_LIB_TYPES}"
+                "Invalid printf library type '${MBED_PRINTF_LIB}'. Possible values:\n ${MBED_PRINTF_LIB_TYPES}"
         )
     endif()
 
@@ -92,7 +92,7 @@ if(${CMAKE_CROSSCOMPILING})
         mbed_set_printf_lib(mbed-core ${MBED_PRINTF_LIB})
 
         target_compile_features(mbed-core
-            INTERFACE
+                INTERFACE
                 c_std_11
                 cxx_std_14
         )
@@ -100,7 +100,7 @@ if(${CMAKE_CROSSCOMPILING})
     endif()
 
     target_compile_definitions(mbed-core
-        INTERFACE
+            INTERFACE
             TARGET_NAME=${MBED_TARGET}
             ${MBED_TARGET_DEFINITIONS}
             ${MBED_CONFIG_DEFINITIONS}
@@ -110,7 +110,7 @@ if(${CMAKE_CROSSCOMPILING})
     if(CMAKE_PROJECT_NAME STREQUAL PROJECT_NAME AND BUILD_TESTING)
         if(NOT BUILD_GREENTEA_TESTS)
             target_compile_definitions(${PROJECT_NAME}
-                INTERFACE
+                    INTERFACE
                     MBED_TEST_MODE
             )
         endif()
@@ -135,13 +135,13 @@ if(${CMAKE_CROSSCOMPILING})
     # for the GCC_ARM and ARM toolchains respectively.
     if(${MBED_TOOLCHAIN} STREQUAL "GCC_ARM")
         target_compile_definitions(mbed-core
-            INTERFACE
+                INTERFACE
                 TOOLCHAIN_GCC_ARM
                 TOOLCHAIN_GCC
         )
     elseif(${MBED_TOOLCHAIN} STREQUAL "ARM")
         target_compile_definitions(mbed-core
-            INTERFACE
+                INTERFACE
                 TOOLCHAIN_ARM
         )
     endif()
@@ -149,7 +149,7 @@ endif()
 
 # Include mbed.h and config from generate folder
 target_include_directories(mbed-core
-    INTERFACE
+        INTERFACE
         ${CMAKE_CURRENT_SOURCE_DIR}
 )
 
