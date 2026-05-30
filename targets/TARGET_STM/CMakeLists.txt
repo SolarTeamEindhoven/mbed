@@ -17,7 +17,7 @@ add_subdirectory(TARGET_STM32L5 EXCLUDE_FROM_ALL)
 add_subdirectory(TARGET_STM32U5 EXCLUDE_FROM_ALL)
 add_subdirectory(TARGET_STM32WB EXCLUDE_FROM_ALL)
 add_subdirectory(TARGET_STM32WL EXCLUDE_FROM_ALL)
-add_subdirectory(tools/TARGET_CUSTOM/TARGET_STM EXCLUDE_FROM_ALL)
+#add_subdirectory(tools/TARGET_CUSTOM/TARGET_STM EXCLUDE_FROM_ALL)
 
 add_library(mbed-stm INTERFACE)
 

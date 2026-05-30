@@ -1,1 +1,0 @@
-add_subdirectory(TARGET_STM32G4 EXCLUDE_FROM_ALL)

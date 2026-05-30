@@ -3097,6 +3097,18 @@
         ],
         "device_name": "STM32G474RETx"
     },
+    "STM32G474VET": {
+        "inherits": [
+            "MCU_STM32G474xE"
+        ],
+        "extra_labels_add": [
+            "STM32G474VET"
+        ],
+        "macros_add": [
+            "STM32G474xx"
+        ],
+        "device_name": "STM32G474VETx"
+    },
     "MCU_STM32G483xE": {
         "inherits": [
             "MCU_STM32G4"

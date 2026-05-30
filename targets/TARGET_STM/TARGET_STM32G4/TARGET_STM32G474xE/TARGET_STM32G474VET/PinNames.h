@@ -2,7 +2,7 @@
  * SPDX-License-Identifier: BSD-3-Clause
  ******************************************************************************
  *
- * Copyright (c) 2016-2023 STMicroelectronics.
+ * Copyright (c) 2016-2026 STMicroelectronics.
  * All rights reserved.
  *
  * This software component is licensed by ST under BSD 3-Clause license,
@@ -15,7 +15,7 @@
  * Automatically generated from STM32CubeMX/db/mcu/STM32G474V(B-C-E)Tx.xml
  */
 
-/* MBED TARGET LIST:  */
+/* MBED TARGET LIST: xxx */
 
 #ifndef MBED_PINNAMES_H
 #define MBED_PINNAMES_H
@@ -233,16 +233,18 @@ typedef enum {
     ARDUINO_UNO_D15 = Px_x,
 #endif
 
+  // Not connected
+  NC = (int)0xFFFFFFFF,
     // STDIO for console print
 #ifdef MBED_CONF_TARGET_STDIO_UART_TX
     CONSOLE_TX = MBED_CONF_TARGET_STDIO_UART_TX,
 #else
-    CONSOLE_TX = Px_x,
+    CONSOLE_TX = NC,
 #endif
 #ifdef MBED_CONF_TARGET_STDIO_UART_RX
     CONSOLE_RX = MBED_CONF_TARGET_STDIO_UART_RX,
 #else
-    CONSOLE_RX = Px_x,
+    CONSOLE_RX = NC,
 #endif
 
     /**** USB pins ****/
@@ -273,8 +275,6 @@ typedef enum {
     SYS_WKUP4 = PA_2,
     SYS_WKUP5 = PC_5,
 
-    // Not connected
-    NC = (int)0xFFFFFFFF
 } PinName;
 
 // Standardized LED and button names
